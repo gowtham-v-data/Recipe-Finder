@@ -1,0 +1,265 @@
+{
+    "recipes": [{
+            "id": 1,
+            "title": "Spaghetti Bolognese",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.ibC0ZQ8poXAwutIsnog_YQHaGu?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Italian",
+            "ingredients": ["Spaghetti", "Tomato Sauce", "Beef", "Onion", "Garlic"],
+            "instructions": "Cook pasta. Cook beef with onion and garlic. Add tomato sauce. Mix with pasta.",
+            "url": "https://www.recipetineats.com/spaghetti-bolognese/"
+        },
+        {
+            "id": 2,
+            "title": "Chicken Curry",
+            "image": "https://th.bing.com/th/id/OIP.X8syj6UAL-swlhSUZZCXzQHaFI?w=270&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3/300x200",
+            "category": "Indian",
+            "ingredients": ["Chicken", "Curry Powder", "Onion", "Tomato", "Yogurt"],
+            "instructions": "Cook chicken with spices, onion, and tomato. Add yogurt for richness.",
+            "url": "https://www.indianhealthyrecipes.com/chicken-curry/"
+        },
+        {
+            "id": 3,
+            "title": "Beef Tacos",
+            "image": "https://tse2.mm.bing.net/th/id/OIP.V60pc6LFIaBn0hO75jm1egHaHZ?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Mexican",
+            "ingredients": ["Tortilla", "Beef", "Lettuce", "Cheese", "Salsa"],
+            "instructions": "Cook beef with spices. Fill tortillas with beef, lettuce, cheese, and salsa.",
+            "url": "https://www.recipetineats.com/ground-beef-tacos-recipe/"
+        },
+        {
+            "id": 4,
+            "title": "Vegetable Stir Fry",
+            "image": "https://tse2.mm.bing.net/th/id/OIP.L4MZS1UXcy-yrqYmp_B_oAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Chinese",
+            "ingredients": ["Mixed Vegetables", "Soy Sauce", "Garlic", "Ginger", "Oil"],
+            "instructions": "Stir fry vegetables with garlic and ginger. Add soy sauce and serve hot.",
+            "url": "https://natashaskitchen.com/vegetable-stir-fry/"
+        },
+        {
+            "id": 5,
+            "title": "Margherita Pizza",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.x3Sp-7jbgtIxuQIgshy1eAHaHm?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Italian",
+            "ingredients": ["Pizza Dough", "Tomato Sauce", "Mozzarella", "Basil"],
+            "instructions": "Spread tomato sauce on dough, add mozzarella and basil. Bake until golden.",
+            "url": "https://www.vegrecipesofindia.com/margherita-pizza-recipe/"
+        },
+        {
+            "id": 6,
+            "title": "Pancakes",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.oX5d_2OyPFdk4QEBV8HprgHaLG?w=667&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "American",
+            "ingredients": ["Flour", "Milk", "Eggs", "Sugar", "Butter"],
+            "instructions": "Mix ingredients into batter. Cook on pan until golden on both sides."
+        },
+        {
+            "id": 7,
+            "title": "Caesar Salad",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.8W2WyHjfNQij1-nAHqVPowHaE8?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Salad",
+            "ingredients": ["Lettuce", "Croutons", "Parmesan", "Caesar Dressing"],
+            "instructions": "Toss lettuce with croutons, parmesan, and Caesar dressing."
+        },
+        {
+            "id": 8,
+            "title": "Sushi Rolls",
+            "image": "https://th.bing.com/th/id/R.54b953031a97211a7dcc437084808b73?rik=kDtrnH22pkD%2b8w&riu=http%3a%2f%2fthaispicesa.com%2fwp-content%2fuploads%2f2021%2f06%2fcalifornia-roll.jpg&ehk=bRS19Dm3XPvVP7fEUGVShwP2v3eNl7daqp75PBmIrsM%3d&risl=&pid=ImgRaw&r=0/300x200",
+            "category": "Japanese",
+            "ingredients": ["Rice", "Seaweed", "Fish", "Vegetables"],
+            "instructions": "Roll rice, fish, and vegetables in seaweed. Slice into rolls."
+        },
+        {
+            "id": 9,
+            "title": "Falafel Wrap",
+            "image": "https://tse1.mm.bing.net/th/id/OIP.AGQgGGQ1GR2f5nVft6pBPQHaE5?rs=1&pid=ImgDetMain&o=7&rm=3300x200",
+            "category": "Middle Eastern",
+            "ingredients": ["Chickpeas", "Spices", "Wrap", "Tahini Sauce", "Vegetables"],
+            "instructions": "Make falafel balls, cook, and wrap with vegetables and tahini sauce."
+        },
+        {
+            "id": 10,
+            "title": "Grilled Salmon",
+            "image": "https://tse2.mm.bing.net/th/id/OIP.1IKnM1dxM0-REsLRxyuhqQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Seafood",
+            "ingredients": ["Salmon", "Lemon", "Garlic", "Olive Oil"],
+            "instructions": "Marinate salmon with lemon and garlic. Grill until cooked."
+        },
+        {
+            "id": 11,
+            "title": "Butter Naan",
+            "image": "https://tse1.mm.bing.net/th/id/OIP.46oUpxSVPziLN1nfTF4oIAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "Indian",
+            "ingredients": ["Flour", "Yogurt", "Butter", "Yeast"],
+            "instructions": "Knead dough with yogurt and yeast. Cook naan on pan and brush with butter."
+        },
+        {
+            "id": 12,
+            "title": "French Omelette",
+            "image": "https://tse1.mm.bing.net/th/id/OIP.bf9yFChxxDZPYT4PvCnKqAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3/300x200",
+            "category": "French",
+            "ingredients": ["Eggs", "Butter", "Salt", "Pepper"],
+            "instructions": "Whisk eggs with seasoning. Cook gently in butter until fluffy."
+        },
+        {
+            "id": 13,
+            "title": "Pad Thai",
+            "image": "https://tse1.mm.bing.net/th/id/OIP.xUHMLZp8XvJXyGlEd3vyFAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Thai",
+            "ingredients": ["Rice Noodles", "Shrimp", "Peanuts", "Egg", "Bean Sprouts"],
+            "instructions": "Stir fry noodles with shrimp, egg, and veggies. Garnish with peanuts."
+        },
+        {
+            "id": 14,
+            "title": "Shawarma",
+            "image": "https://www.licious.in/blog/wp-content/uploads/2020/12/Chicken-Shawarma.jpg",
+            "category": "Middle Eastern",
+            "ingredients": ["Chicken", "Pita Bread", "Garlic Sauce", "Lettuce", "Tomato"],
+            "instructions": "Grill marinated chicken. Wrap in pita with garlic sauce and veggies."
+        },
+        {
+            "id": 15,
+            "title": "Ramen",
+            "image": "https://tse3.mm.bing.net/th/id/OIP.G_Y7rYebIIHQDTHKWFiOVgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Japanese",
+            "ingredients": ["Ramen Noodles", "Broth", "Egg", "Pork", "Seaweed"],
+            "instructions": "Simmer broth, cook noodles, and top with egg, pork, and seaweed."
+        },
+        {
+            "id": 16,
+            "title": "Paella",
+            "image": "https://thumbs.dreamstime.com/b/overhead-view-typical-delicious-spanish-paella-seafood-serving-size-overhead-view-typical-delicious-spanish-paella-264071374.jpg",
+            "category": "Spanish",
+            "ingredients": ["Rice", "Seafood", "Saffron", "Peas", "Bell Peppers"],
+            "instructions": "Cook rice with saffron and broth. Add seafood and vegetables."
+        },
+        {
+            "id": 17,
+            "title": "Pho",
+            "image": "https://static.vecteezy.com/system/resources/previews/039/074/360/non_2x/ai-generated-a-fragrant-bowl-of-pho-a-vietnamese-noodle-soup-with-thinly-sliced-beef-and-aromatic-herbs-free-photo.jpeg",
+            "category": "Vietnamese",
+            "ingredients": ["Rice Noodles", "Beef", "Broth", "Bean Sprouts", "Herbs"],
+            "instructions": "Simmer beef broth. Add noodles, beef slices, and fresh herbs."
+        },
+        {
+            "id": 18,
+            "title": "Greek Gyro",
+            "image": "https://tse2.mm.bing.net/th/id/OIP.zTsPVD932dSRSwS5CEzUqQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Greek",
+            "ingredients": ["Pita Bread", "Lamb", "Tzatziki Sauce", "Onion", "Tomato"],
+            "instructions": "Grill lamb, wrap in pita with tzatziki, onion, and tomato."
+        },
+        {
+            "id": 19,
+            "title": "Burger",
+            "image": "https://th.bing.com/th/id/OIP.k0dPCbmJK54AyV9l3eLdzgHaEo?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "American",
+            "ingredients": ["Buns", "Beef Patty", "Cheese", "Lettuce", "Tomato"],
+            "instructions": "Grill patty, assemble with bun, cheese, and vegetables."
+        },
+        {
+            "id": 20,
+            "title": "Pad Krapow (Thai Basil Chicken)",
+            "image": "https://inquiringchef.com/wp-content/uploads/2020/02/Recipe-22.jpg",
+            "category": "Thai",
+            "ingredients": ["Chicken", "Thai Basil", "Garlic", "Chili", "Soy Sauce"],
+            "instructions": "Stir fry chicken with garlic, chili, and Thai basil. Serve with rice."
+        },
+        {
+            "id": 21,
+            "title": "Lasagna",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.cqvryygl7Z_m1VEZFtjPPgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Italian",
+            "ingredients": ["Lasagna Sheets", "Beef", "Tomato Sauce", "Cheese"],
+            "instructions": "Layer pasta sheets with beef sauce and cheese. Bake until golden."
+        },
+        {
+            "id": 22,
+            "title": "Pav Bhaji",
+            "image": "https://static.vecteezy.com/system/resources/previews/016/282/565/large_2x/cheese-pav-bhaji-recipe-is-a-street-food-bhaji-pav-recipe-with-addition-of-cheese-free-photo.jpg",
+            "category": "Indian",
+            "ingredients": ["Vegetables", "Butter", "Spices", "Bread Rolls"],
+            "instructions": "Mash vegetables with spices. Serve with buttered bread rolls."
+        },
+        {
+            "id": 23,
+            "title": "Hummus with Pita",
+            "image": "https://entertainingwithbeth.com/wp-content/uploads/2021/02/HomemadeHummus_FeaturedImage-640x640.jpg",
+            "category": "Middle Eastern",
+            "ingredients": ["Chickpeas", "Tahini", "Olive Oil", "Lemon"],
+            "instructions": "Blend chickpeas, tahini, and lemon juice. Serve with pita bread."
+        },
+        {
+            "id": 24,
+            "title": "Chicken Alfredo Pasta",
+            "image": "https://cdn.apartmenttherapy.info/image/fetch/f_auto,q_auto:eco/https://storage.googleapis.com/gen-atmedia/3/2015/09/308787bbdf444eb961ade3990cb8ae509f208178.jpeg",
+            "category": "Italian",
+            "ingredients": ["Pasta", "Chicken", "Cream", "Parmesan"],
+            "instructions": "Cook pasta. Toss with chicken and creamy Alfredo sauce."
+        },
+        {
+            "id": 25,
+            "title": "Dim Sum",
+            "image": "https://www.tripsavvy.com/thmb/67a1SALVRESrfuh58s23tTT09cE=/5616x3745/filters:no_upscale():max_bytes(150000):strip_icc()/taiwan--close-up-of-dim-sum-548308157-c7928cff853d412296db762ee47ca8d8.jpg",
+            "category": "Chinese",
+            "ingredients": ["Dumpling Wrappers", "Pork", "Shrimp", "Cabbage"],
+            "instructions": "Fill wrappers with mixture. Steam until fully cooked."
+        },
+        {
+            "id": 26,
+            "title": "Shakshuka",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.b46WUn6w-KKy9MCEn6yw9gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Middle Eastern",
+            "ingredients": ["Eggs", "Tomato Sauce", "Onion", "Spices"],
+            "instructions": "Simmer tomato sauce with spices. Poach eggs in sauce."
+        },
+        {
+            "id": 27,
+            "title": "Fish and Chips",
+            "image": "https://tse2.mm.bing.net/th/id/OIP.6xq3uxUNUknDlWFRaZbZuwHaGK?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "British",
+            "ingredients": ["Fish", "Potatoes", "Flour", "Oil"],
+            "instructions": "Deep fry battered fish and potatoes until crispy."
+        },
+        {
+            "id": 28,
+            "title": "Burrito",
+            "image": "https://th.bing.com/th/id/OIP.IxmvN5sbPxy4gKIhYhiA1QHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Mexican",
+            "ingredients": ["Tortilla", "Rice", "Beans", "Meat", "Cheese"],
+            "instructions": "Fill tortilla with rice, beans, and meat. Roll tightly."
+        },
+        {
+            "id": 29,
+            "title": "Spring Rolls",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.k14ICh_56BnTrelydq8OdQHaFC?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Chinese",
+            "ingredients": ["Rice Paper", "Vegetables", "Shrimp", "Soy Sauce"],
+            "instructions": "Fill rice paper with veggies and shrimp. Roll and serve."
+        },
+        {
+            "id": 30,
+            "title": "Tiramisu",
+            "image": "https://tse3.mm.bing.net/th/id/OIP.IrDHiQq_0L-lN0hS6MlDHwHaEy?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Dessert",
+            "ingredients": ["Ladyfingers", "Coffee", "Mascarpone", "Cocoa Powder"],
+            "instructions": "Layer coffee-soaked ladyfingers with mascarpone cream. Chill and serve."
+        },
+        {
+            "id": 31,
+            "title": "Miso Soup",
+            "image": "https://images.eatthismuch.com/img/45136_erin_m_f1c1bdfa-50fe-4f60-95bd-18b0b6b298b7.png",
+            "category": "Japanese",
+            "ingredients": ["Miso Paste", "Tofu", "Seaweed", "Green Onion"],
+            "instructions": "Simmer broth, add miso paste, tofu, and seaweed. Serve hot."
+        },
+        {
+            "id": 32,
+            "title": "Churros",
+            "image": "https://tse1.explicit.bing.net/th/id/OIP.IidV0PchIWUuqRTXeqKzrwHaLI?rs=1&pid=ImgDetMain&o=7&rm=3",
+            "category": "Spanish Dessert",
+            "ingredients": ["Flour", "Sugar", "Butter", "Cinnamon"],
+            "instructions": "Fry dough sticks and coat with cinnamon sugar. Serve with chocolate.",
+            "url": "https://www.allrecipes.com/recipe/24700/churros/"
+        }
+    ]
+}
